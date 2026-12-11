@@ -18,7 +18,7 @@ function validateTelegramInitData(initData) {
 
   params.delete("hash");
   // The signature field is not part of the data-check string.
-  params.delete("signature");
+  
 
   const dataCheckString = [...params.entries()]
     .sort(([a], [b]) => a.localeCompare(b))
