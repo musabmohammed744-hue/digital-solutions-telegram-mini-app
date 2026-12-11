@@ -19,7 +19,7 @@
   document.querySelectorAll("[data-go]").forEach(button => {
     button.addEventListener("click", () => scrollToSection(button.dataset.go));
   });
-  document.querySelectorAll("[data-scroll]").forEach(bnpm -vutton => {
+  document.querySelectorAll("[data-scroll]").forEach(button => {
     button.addEventListener("click", () => scrollToSection(button.dataset.scroll));
   });
 

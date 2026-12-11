@@ -25,10 +25,10 @@ function validateTelegramInitData(initData) {
     .map(([key, value]) => `${key}=${value}`)
     .join("\n");
 
-  const secretKey = crypto
-    .createHmac("sha256", config.botToken)
-    .update("WebAppData")
-    .digest();
+    const secretKey = crypto
+  .createHmac("sha256", "WebAppData")
+  .update(config.botToken)
+  .digest();
 
   const calculatedHash = crypto
     .createHmac("sha256", secretKey)
