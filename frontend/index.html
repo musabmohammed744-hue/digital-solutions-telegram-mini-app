@@ -1,91 +1,336 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b1424">
+
+  <meta name="description" content="Digital Solutions is an Addis Ababa-based digital agency providing web development, e-commerce, UI/UX design and custom web applications.">
+
   <title>Digital Solutions | Web Development</title>
+
   <link rel="stylesheet" href="/style.css">
+
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
 </head>
+
 <body>
   <div class="app-shell">
+
+    <!-- HEADER -->
     <header class="topbar">
       <a class="brand" href="#" aria-label="Digital Solutions home">
         <span class="brand-mark">DS</span>
         <span>Digital <b>Solutions</b></span>
       </a>
-      <span class="status-pill"><i></i> Available for projects</span>
+
+      <span class="status-pill">
+        <i></i> Available for projects
+      </span>
     </header>
 
     <main>
+
+      <!-- HERO SECTION -->
       <section class="hero">
-        <div class="eyebrow"><span></span> DIGITAL AGENCY · ADDIS ABABA</div>
-        <h1>We build digital<br><span>experiences that work.</span></h1>
-        <p class="hero-copy">Websites, online stores and custom web applications that help ambitious businesses move forward.</p>
-        <button class="primary-btn" data-go="quote">Start a project <span>↗</span></button>
-        <div class="hero-foot"><span>DESIGN</span><span>DEVELOPMENT</span><span>GROWTH</span></div>
-        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="eyebrow">
+          <span></span> DIGITAL AGENCY · ADDIS ABABA
+        </div>
+
+        <h1>
+          We build digital<br>
+          <span>experiences that work.</span>
+        </h1>
+
+        <p class="hero-copy">
+          Websites, online stores and custom web applications
+          that help ambitious businesses move forward.
+        </p>
+
+        <button class="primary-btn" data-go="quote">
+          Start a project <span>↗</span>
+        </button>
+
+        <div class="hero-foot">
+          <span>DESIGN</span>
+          <span>DEVELOPMENT</span>
+          <span>GROWTH</span>
+        </div>
+
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
       </section>
 
+      <!-- SERVICES SECTION -->
       <section class="section" id="services">
-        <div class="section-heading"><div><p class="eyebrow">WHAT WE DO</p><h2>Services built around you.</h2></div><span class="section-index">01 / 03</span></div>
-        <div class="service-grid">
-          <article class="service-card"><span class="service-icon">⌘</span><h3>Web Development</h3><p>Fast, responsive business websites designed to turn visitors into customers.</p><span class="card-arrow">↗</span></article>
-          <article class="service-card"><span class="service-icon">▦</span><h3>E-commerce</h3><p>Online stores with product catalogs, checkout flows and payment integration.</p><span class="card-arrow">↗</span></article>
-          <article class="service-card"><span class="service-icon">✳</span><h3>UI / UX Design</h3><p>Clear, modern interfaces that make every interaction feel effortless.</p><span class="card-arrow">↗</span></article>
-          <article class="service-card"><span class="service-icon">⌘</span><h3>Web Applications</h3><p>Custom digital tools and business systems built for your workflow.</p><span class="card-arrow">↗</span></article>
-          <article class="service-card"><span class="service-icon">↻</span><h3>Maintenance</h3><p>Ongoing updates, improvements and technical support for your website.</p><span class="card-arrow">↗</span></article>
-          <article class="service-card"><span class="service-icon">◎</span><h3>SEO Foundations</h3><p>Technical foundations that help search engines understand your website.</p><span class="card-arrow">↗</span></article>
-        </div>
-      </section>
-
-      <section class="work-panel">
-        <div><p class="eyebrow">OUR APPROACH</p><h2>Good work.<br><span>Clear process.</span></h2></div>
-        <div class="process-list">
-          <div><b>01</b><span><strong>Discover</strong><small>We understand your goals and audience.</small></span></div>
-          <div><b>02</b><span><strong>Design & build</strong><small>We create and develop your solution.</small></span></div>
-          <div><b>03</b><span><strong>Launch & support</strong><small>We test, launch and help you move forward.</small></span></div>
-        </div>
-      </section>
-
-      <section class="section quote-section" id="quote">
-        <div class="section-heading"><div><p class="eyebrow">LET'S WORK TOGETHER</p><h2>Tell us about your project.</h2><p class="muted">Share a few details. Our team will follow up with you.</p></div><span class="section-index">02 / 03</span></div>
-        <form id="quote-form">
-          <div class="form-row">
-            <label>Your name<input name="customerName" autocomplete="name" maxlength="80" required placeholder="e.g. Alex Morgan"></label>
-            <label>Email or phone<input name="contact" autocomplete="email" maxlength="120" required placeholder="How can we reach you?"></label>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WHAT WE DO</p>
+            <h2>Services built around you.</h2>
           </div>
-          <label>What do you need?
+          <span class="section-index">01 / 03</span>
+        </div>
+
+        <div class="service-grid">
+
+          <article class="service-card">
+            <span class="service-icon">⌘</span>
+            <h3>Web Development</h3>
+            <p>Fast, responsive business websites designed to turn visitors into customers.</p>
+            <span class="card-arrow">↗</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon">▦</span>
+            <h3>E-commerce</h3>
+            <p>Online stores with product catalogs, checkout flows and payment integration.</p>
+            <span class="card-arrow">↗</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon">✳</span>
+            <h3>UI / UX Design</h3>
+            <p>Clear, modern interfaces that make every interaction feel effortless.</p>
+            <span class="card-arrow">↗</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon">⌘</span>
+            <h3>Web Applications</h3>
+            <p>Custom digital tools and business systems built for your workflow.</p>
+            <span class="card-arrow">↗</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon">↻</span>
+            <h3>Maintenance</h3>
+            <p>Ongoing updates, improvements and technical support for your website.</p>
+            <span class="card-arrow">↗</span>
+          </article>
+
+          <article class="service-card">
+            <span class="service-icon">◎</span>
+            <h3>SEO Foundations</h3>
+            <p>Technical foundations that help search engines understand your website.</p>
+            <span class="card-arrow">↗</span>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- OUR APPROACH -->
+      <section class="work-panel">
+        <div>
+          <p class="eyebrow">OUR APPROACH</p>
+          <h2>Good work.<br><span>Clear process.</span></h2>
+        </div>
+
+        <div class="process-list">
+
+          <div>
+            <b>01</b>
+            <span>
+              <strong>Discover</strong>
+              <small>We understand your goals and audience.</small>
+            </span>
+          </div>
+
+          <div>
+            <b>02</b>
+            <span>
+              <strong>Design & build</strong>
+              <small>We create and develop your solution.</small>
+            </span>
+          </div>
+
+          <div>
+            <b>03</b>
+            <span>
+              <strong>Launch & support</strong>
+              <small>We test, launch and help you move forward.</small>
+            </span>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- PROJECT REQUEST FORM -->
+      <section class="section quote-section" id="quote">
+
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LET'S WORK TOGETHER</p>
+            <h2>Tell us about your project.</h2>
+            <p class="muted">
+              Share a few details. Our team will follow up with you.
+            </p>
+          </div>
+
+          <span class="section-index">02 / 03</span>
+        </div>
+
+        <form id="quote-form">
+
+          <div class="form-row">
+
+            <label>
+              Your name
+              <input
+                name="customerName"
+                autocomplete="name"
+                maxlength="80"
+                required
+                placeholder="e.g. Alex Morgan"
+              >
+            </label>
+
+            <label>
+              Email or phone
+              <input
+                name="contact"
+                autocomplete="email"
+                maxlength="120"
+                required
+                placeholder="How can we reach you?"
+              >
+            </label>
+
+          </div>
+
+          <label>
+            What do you need?
+
             <select name="service" required>
               <option value="">Choose a service</option>
-              <option>Business Website</option><option>E-commerce Website</option>
-              <option>Web Application</option><option>UI/UX Design</option>
-              <option>Website Maintenance</option><option>Other</option>
+              <option>Business Website</option>
+              <option>E-commerce Website</option>
+              <option>Web Application</option>
+              <option>UI/UX Design</option>
+              <option>Website Maintenance</option>
+              <option>Other</option>
             </select>
           </label>
-          <label>Estimated budget <span class="optional">Optional</span><input name="budget" maxlength="80" placeholder="e.g. 30,000–50,000 ETB"></label>
-          <label>Project details<textarea name="details" minlength="10" maxlength="2000" required placeholder="What would you like to build? What should it do?"></textarea></label>
-          <button class="primary-btn submit-btn" type="submit">Send project request <span>↗</span></button>
-          <p class="form-note" id="form-message" role="status">Your details are used only to respond to this inquiry.</p>
+
+          <label>
+            Estimated budget
+            <span class="optional">Optional</span>
+
+            <input
+              name="budget"
+              maxlength="80"
+              placeholder="e.g. 30,000–50,000 ETB"
+            >
+          </label>
+
+          <label>
+            Project details
+
+            <textarea
+              name="details"
+              minlength="10"
+              maxlength="2000"
+              required
+              placeholder="What would you like to build? What should it do?"
+            ></textarea>
+          </label>
+
+          <button class="primary-btn submit-btn" type="submit">
+            Send project request <span>↗</span>
+          </button>
+
+          <p class="form-note" id="form-message" role="status">
+            Your details are used only to respond to this inquiry.
+          </p>
+
         </form>
       </section>
 
+      <!-- UPDATED CONTACT SECTION -->
       <section class="contact-panel" id="contact">
-        <div><p class="eyebrow">GET IN TOUCH</p><h2>Have a question?</h2><p class="muted">We'd be glad to hear what you're planning.</p></div>
-        <a class="contact-link" href="mailto:info@example.com">info@example.com <span>↗</span></a>
-        <p class="location">Addis Ababa, Ethiopia</p>
+
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+
+          <h2>Have a question?</h2>
+
+          <p class="muted">
+            We'd be glad to hear what you're planning.
+            Contact Digital Solutions and let's discuss your next project.
+          </p>
+        </div>
+
+        <!-- EMAIL -->
+        <a
+          class="contact-link"
+          href="mailto:digital.solution.et@gmail.com"
+        >
+          <span>Email Us</span>
+          digital.solution.et@gmail.com
+          <span>↗</span>
+        </a>
+
+        <!-- PHONE -->
+        <a
+          class="contact-link"
+          href="tel:+251703308796"
+        >
+          <span>Call Us</span>
+          +251 703 308 796
+          <span>↗</span>
+        </a>
+
+        <!-- TELEGRAM -->
+        <a
+          class="contact-link"
+          href="https://t.me/musabaau"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Telegram</span>
+          @musabaau
+          <span>↗</span>
+        </a>
+
+        <!-- LOCATION -->
+        <p class="location">
+          Addis Ababa, Ethiopia
+        </p>
+
       </section>
+
     </main>
 
-    <footer><span>© <span id="year"></span> Digital Solutions</span><span>Built for better business.</span></footer>
+    <!-- FOOTER -->
+    <footer>
+      <span>
+        © <span id="year"></span> Digital Solutions
+      </span>
+
+      <span>Built for better business.</span>
+    </footer>
+
   </div>
 
+  <!-- BOTTOM NAVIGATION -->
   <nav class="bottom-nav" aria-label="Main navigation">
-    <button class="nav-item active" data-scroll="services"><span>⌂</span>Services</button>
-    <button class="nav-item" data-scroll="quote"><span>＋</span>Project</button>
-    <button class="nav-item" data-scroll="contact"><span>↗</span>Contact</button>
+
+    <button class="nav-item active" data-scroll="services">
+      <span>⌂</span>Services
+    </button>
+
+    <button class="nav-item" data-scroll="quote">
+      <span>＋</span>Project
+    </button>
+
+    <button class="nav-item" data-scroll="contact">
+      <span>↗</span>Contact
+    </button>
+
   </nav>
+
+  <!-- JAVASCRIPT -->
   <script src="/app.js"></script>
+
 </body>
 </html>
