@@ -70,3 +70,189 @@ footer{display:flex;justify-content:space-between;color:#627790;font-size:10px;p
  .nav-item{border:0;background:transparent;color:#8fa4bd;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:1px;padding:3px 20px}
  .nav-item span{font-size:19px}.nav-item.active{color:#7ec4ff}
 }
+
+/* =================================
+   DIGITAL SOLUTIONS THEME SYSTEM
+================================= */
+
+/* DARK MODE */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page-bg: #0b1424;
+  --surface-bg: #111f33;
+  --card-bg: #14243a;
+  --input-bg: #101d30;
+
+  --text-main: #f4f7fc;
+  --text-muted: #9aaac0;
+
+  --border-color: #263750;
+
+  --primary-color: #4388ff;
+  --primary-text: #ffffff;
+
+  --nav-bg: #101d30;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+/* LIGHT MODE */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --page-bg: #f4f7fc;
+  --surface-bg: #ffffff;
+  --card-bg: #ffffff;
+  --input-bg: #f8faff;
+
+  --text-main: #142238;
+  --text-muted: #64748b;
+
+  --border-color: #dce4ef;
+
+  --primary-color: #2563eb;
+  --primary-text: #ffffff;
+
+  --nav-bg: #ffffff;
+  --shadow-color: rgba(15, 23, 42, 0.07);
+}
+
+/* MAIN BACKGROUNDS */
+body,
+.app-shell {
+  background: var(--page-bg);
+  color: var(--text-main);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* HEADER */
+.topbar {
+  background: var(--page-bg);
+}
+
+/* HEADINGS AND TEXT */
+h1, h2, h3, h4,
+.brand,
+strong {
+  color: var(--text-main);
+}
+
+p,
+small,
+.muted {
+  color: var(--text-muted);
+}
+
+/* SERVICE CARDS */
+.service-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 8px 25px var(--shadow-color);
+}
+
+/* PROCESS PANEL */
+.work-panel,
+.contact-panel {
+  background: var(--surface-bg);
+  border: 1px solid var(--border-color);
+}
+
+/* FORM */
+.quote-section input,
+.quote-section select,
+.quote-section textarea {
+  background: var(--input-bg);
+  color: var(--text-main);
+  border: 1px solid var(--border-color);
+}
+
+.quote-section input::placeholder,
+.quote-section textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* CONTACT LINKS */
+.contact-link {
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+/* NAVIGATION */
+.bottom-nav {
+  background: var(--nav-bg);
+  border-top: 1px solid var(--border-color);
+}
+
+/* THEME BUTTON */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border-radius: 30px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-main);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-1px);
+}
+
+#theme-icon {
+  font-size: 16px;
+}
+
+/* HERO */
+.hero {
+  color: var(--text-main);
+}
+
+/* BUTTONS */
+.primary-btn {
+  background: var(--primary-color);
+  color: var(--primary-text);
+}
+
+/* SMOOTH TRANSITIONS */
+.service-card,
+.work-panel,
+.contact-panel,
+.bottom-nav,
+.contact-link,
+input,
+select,
+textarea {
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* MOBILE HEADER */
+@media (max-width: 480px) {
+  .header-actions {
+    gap: 6px;
+  }
+
+  .theme-toggle {
+    padding: 8px;
+  }
+
+  .theme-toggle #theme-label {
+    display: none;
+  }
+}

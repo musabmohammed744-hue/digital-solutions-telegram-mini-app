@@ -73,3 +73,84 @@
     }
   });
 })();
+
+/* =================================
+   DIGITAL SOLUTIONS THEME MANAGER
+================================= */
+
+(function () {
+  const toggle = document.getElementById("theme-toggle");
+  const icon = document.getElementById("theme-icon");
+  const label = document.getElementById("theme-label");
+
+  const tg = window.Telegram?.WebApp;
+
+  // Previously selected theme
+  let savedTheme = localStorage.getItem("ds-theme");
+
+  // Use saved preference or Telegram theme
+  function getInitialTheme() {
+    if (savedTheme === "dark" || savedTheme === "light") {
+      return savedTheme;
+    }
+
+    return tg?.colorScheme === "light" ? "light" : "dark";
+  }
+
+  // Apply theme
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+
+    if (theme === "dark") {
+      icon.textContent = "☀";
+      label.textContent = "Light Mode";
+      toggle.setAttribute("aria-label", "Switch to light mode");
+    } else {
+      icon.textContent = "☾";
+      label.textContent = "Dark Mode";
+      toggle.setAttribute("aria-label", "Switch to dark mode");
+    }
+
+    // Synchronize Telegram interface colors
+    if (tg) {
+      const background = theme === "dark"
+        ? "#0b1424"
+        : "#f4f7fc";
+
+      tg.setHeaderColor(background);
+      tg.setBackgroundColor(background);
+    }
+  }
+
+  // Initial theme
+  applyTheme(getInitialTheme());
+
+  // Manual theme switching
+  toggle.addEventListener("click", function () {
+    const currentTheme =
+      document.documentElement.getAttribute("data-theme");
+
+    const newTheme =
+      currentTheme === "dark" ? "light" : "dark";
+
+    // Save user's preference
+    savedTheme = newTheme;
+    localStorage.setItem("ds-theme", newTheme);
+
+    applyTheme(newTheme);
+  });
+
+  // Follow Telegram theme changes
+  if (tg) {
+    tg.onEvent("themeChanged", function () {
+      // Only follow Telegram automatically
+      // when the user has not selected a manual theme.
+      if (!localStorage.getItem("ds-theme")) {
+        applyTheme(
+          tg.colorScheme === "light" ? "light" : "dark"
+        );
+      }
+    });
+  }
+
+})();
